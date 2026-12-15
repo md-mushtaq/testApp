@@ -20,7 +20,7 @@ export default function Update() {
         try {
             e.preventDefault()
             // const myResult = await axios.get("http://localhost:3005/search/" + searchIsbn)
-            const myResult = await axios.get(`http://localhost:3005/search/${searchIsbn}`)
+            const myResult = await axios.get(`https://testapp-server-76d2.onrender.com/search/${searchIsbn}`)
             console.log(myResult.data)
             if (!myResult.data) { //checking for false (if false)
                 setIsbn("")
